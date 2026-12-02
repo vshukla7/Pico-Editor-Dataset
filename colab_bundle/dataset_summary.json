@@ -1,0 +1,9 @@
+{
+  "total_records": 2134,
+  "with_rendered_contact_sheet_image": 185,
+  "text_only_records": 1949,
+  "train_count": 2023,
+  "val_count": 111,
+  "vision_only_train_count": 171,
+  "benchmark_file": "benchmark_prompt.json"
+}

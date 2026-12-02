@@ -1,0 +1,2422 @@
+[
+  {
+    "full_name": "remotion-dev/remotion",
+    "clone_url": "https://github.com/remotion-dev/remotion.git",
+    "stars": 77196,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "🎥      Make videos programmatically with React",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "Vincentwei1021/video-shotcraft",
+    "clone_url": "https://github.com/Vincentwei1021/video-shotcraft.git",
+    "stars": 24171,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/skills",
+    "clone_url": "https://github.com/remotion-dev/skills.git",
+    "stars": 8602,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Agent Skills",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "mromidev/claude-animated-shorts",
+    "clone_url": "https://github.com/mromidev/claude-animated-shorts.git",
+    "stars": 5922,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Vincentwei1021/anything2explainer",
+    "clone_url": "https://github.com/Vincentwei1021/anything2explainer.git",
+    "stars": 3799,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "0xsline/OpenChatCut",
+    "clone_url": "https://github.com/0xsline/OpenChatCut.git",
+    "stars": 3456,
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "description": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Vincentwei1021/video-talkcraft",
+    "clone_url": "https://github.com/Vincentwei1021/video-talkcraft.git",
+    "stars": 2647,
+    "language": "HTML",
+    "license": "NOASSERTION",
+    "description": "Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Remocn/remocn",
+    "clone_url": "https://github.com/Remocn/remocn.git",
+    "stars": 2070,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Production-ready animations, transitions, backgrounds, and scenes for Remotion",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "openvideodev/react-video-editor",
+    "clone_url": "https://github.com/openvideodev/react-video-editor.git",
+    "stars": 1850,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Online react video editor using remotion. Capcut and canva clone.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Agents365-ai/video-podcast-maker",
+    "clone_url": "https://github.com/Agents365-ai/video-podcast-maker.git",
+    "stars": 1741,
+    "language": "Python",
+    "license": "MIT",
+    "description": "Topic → 4K narrated video for coding agents. v5.3.0: local TTS (edge free + azure, no external engine), manifest-based Asset Engine, Remotion composition, cost-gated AI generation, Bilibili/YouTube/Xiaohongshu/Douyin/WeChat Channels",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "haidrrrry/claude-remotion-skill",
+    "clone_url": "https://github.com/haidrrrry/claude-remotion-skill.git",
+    "stars": 1505,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/github-unwrapped",
+    "clone_url": "https://github.com/remotion-dev/github-unwrapped.git",
+    "stars": 1333,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Your coding year in review",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/github-unwrapped-2022",
+    "clone_url": "https://github.com/remotion-dev/github-unwrapped-2022.git",
+    "stars": 1320,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Your coding year in review #GitHubUnwrapped",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/trailer",
+    "clone_url": "https://github.com/remotion-dev/trailer.git",
+    "stars": 1165,
+    "language": "TypeScript",
+    "license": null,
+    "description": "The promo video for Remotion",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "mohyware/clip-js",
+    "clone_url": "https://github.com/mohyware/clip-js.git",
+    "stars": 776,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "online video editor built with nextjs, remotion and ffmpeg (web assembly port) for render.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "shadcn-labs/snapcn",
+    "clone_url": "https://github.com/shadcn-labs/snapcn.git",
+    "stars": 731,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "A shadcn registry of Remotion components for product demo videos. Install a text reveal, device frame, terminal session, logo sting or a whole scene with a command.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "av/remotion-bits",
+    "clone_url": "https://github.com/av/remotion-bits.git",
+    "stars": 524,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Ready-made animated components for Remotion — charts, transitions, text reveals, and more",
+    "default_branch": "master",
+    "source": "github-search"
+  },
+  {
+    "full_name": "njrhts2kvv-star/FredTalk",
+    "clone_url": "https://github.com/njrhts2kvv-star/FredTalk.git",
+    "stars": 513,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "FredTalk：口播视频制作 Skill、可检索动效库与 Remotion 审看流程。在线视觉库：https://www.fred-fu.com/visual-library",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "wcandillon/remotion-fireship",
+    "clone_url": "https://github.com/wcandillon/remotion-fireship.git",
+    "stars": 498,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Fireship video made with React",
+    "default_branch": "master",
+    "source": "github-search"
+  },
+  {
+    "full_name": "fahniazz/claude-shorts-skills",
+    "clone_url": "https://github.com/fahniazz/claude-shorts-skills.git",
+    "stars": 494,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Akillll-DuoHe/fy-code-animation",
+    "clone_url": "https://github.com/Akillll-DuoHe/fy-code-animation.git",
+    "stars": 484,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "把中文文案、画风提示词和声音做成前后连贯的代码动画（Remotion / Canvas / HTML）的 DeepSeek Harness 技能。341 画风库检索、语义分镜、镜头转场、角色表演、四案音乐与音效、检查返修。",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "kelano86/what-if-animation",
+    "clone_url": "https://github.com/kelano86/what-if-animation.git",
+    "stars": 441,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "A free skill for Claude Code and OpenCode (runs on a free model): one topic line in, a finished 15-25 s What If animated episode out. Every frame drawn in code (SVG + Remotion); voice and sound from ElevenLabs.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "hassancs91/claude-faceless-shorts-creator",
+    "clone_url": "https://github.com/hassancs91/claude-faceless-shorts-creator.git",
+    "stars": 420,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "A faceless YouTube-Shorts factory driven by Claude Code: pure-TSX Remotion visuals, ElevenLabs voice with word-exact captions, library-first sound design. 12 complete example shorts included.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Alexwtlf/agentic-product-demo",
+    "clone_url": "https://github.com/Alexwtlf/agentic-product-demo.git",
+    "stars": 412,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Create polished product demo videos with AI coding agents and Remotion. The UI is code, not a screen recording.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "hassancs91/claude-youtube-editor",
+    "clone_url": "https://github.com/hassancs91/claude-youtube-editor.git",
+    "stars": 399,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Record the talking head, Claude Code does the rest: the cut, the visuals, the voice, the sound effects, the thumbnail, and the YouTube upload. Every screen moment is built as Remotion TSX code, never screen-recorded.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Hainrixz/editor-pro-max",
+    "clone_url": "https://github.com/Hainrixz/editor-pro-max.git",
+    "stars": 317,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "AI-powered video editor by @soyenriquerocha — built with Remotion + Claude Code. Describe videos in natural language, get professional MP4s. 25 components, 9 templates, 7 skills.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/template-tiktok",
+    "clone_url": "https://github.com/remotion-dev/template-tiktok.git",
+    "stars": 310,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Generate TikTok-style captions with Whisper.cpp",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "reactvideoeditor/remotion-templates",
+    "clone_url": "https://github.com/reactvideoeditor/remotion-templates.git",
+    "stars": 309,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Free Remotion Effects & Animations",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "deenukhan/animation-styles",
+    "clone_url": "https://github.com/deenukhan/animation-styles.git",
+    "stars": 301,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "39 animation styles drawn in code with Remotion, as a Claude Code skill. One 5-second chai film in every style, ready to retell with your own story.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/template-prompt-to-motion-graphics-saas",
+    "clone_url": "https://github.com/remotion-dev/template-prompt-to-motion-graphics-saas.git",
+    "stars": 300,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "Azure12355/weilanx-claude-videos",
+    "clone_url": "https://github.com/Azure12355/weilanx-claude-videos.git",
+    "stars": 293,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Hand-drawn and pixel-art explainer videos written entirely in code — Remotion + React + SVG, procedural music & SFX, subtitle-driven timing",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "nyanko3141592/remotion-voicevox-template",
+    "clone_url": "https://github.com/nyanko3141592/remotion-voicevox-template.git",
+    "stars": 288,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Remotion + VOICEVOX動画テンプレート（ずんだもん＆めたん掛け合い動画）",
+    "default_branch": "master",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/template-audiogram",
+    "clone_url": "https://github.com/remotion-dev/template-audiogram.git",
+    "stars": 279,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A template for making podcast video clips with Remotion.",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "0xS4N4TG/papercut-explainer",
+    "clone_url": "https://github.com/0xS4N4TG/papercut-explainer.git",
+    "stars": 271,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Short vertical cut-paper explainer reels, made by your coding agent. Nine Agent Skills plus a Remotion library. Works with Claude Code, OpenCode, Codex, Gemini CLI, Cursor, Copilot and more.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Cuongyd196/remotion-cuongit-template",
+    "clone_url": "https://github.com/Cuongyd196/remotion-cuongit-template.git",
+    "stars": 260,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Bộ skill cho AI agent tạo video ngắn 9:16 bằng Remotion: giải thích chủ đề, giới thiệu GitHub repo, so sánh hai lựa chọn.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "erduo1998-cell/erduo-broll-loop-engineering",
+    "clone_url": "https://github.com/erduo1998-cell/erduo-broll-loop-engineering.git",
+    "stars": 259,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "SRT 驱动的双后端 B-roll Agent Skill：自动路由 HyperFrames / Remotion，集成 152 张 Shotcraft 镜头卡",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "yuxuant2025/vision-video-in-a-weekend",
+    "clone_url": "https://github.com/yuxuant2025/vision-video-in-a-weekend.git",
+    "stars": 246,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Ship a 2-3 min product vision video in a weekend — using only AI tools. No filming, no editing suite, no design chops needed. PASTOR framework + ElevenLabs + HeyGen + Remotion template + prompt libraries + worked example.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "howznguyen/shorts-kit",
+    "clone_url": "https://github.com/howznguyen/shorts-kit.git",
+    "stars": 229,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Make narrated vertical shorts (TikTok, YouTube Shorts, Reels) with a coding agent and Remotion. 9+ agent skills, 20+ story flows, fact ledger, CC0 SFX.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "stefanwittwer/remotion-animated",
+    "clone_url": "https://github.com/stefanwittwer/remotion-animated.git",
+    "stars": 227,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "🌟 A delightful way to animate objects in Remotion.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "kevinbadi/hyperedit",
+    "clone_url": "https://github.com/kevinbadi/hyperedit.git",
+    "stars": 226,
+    "language": "TypeScript",
+    "license": null,
+    "description": "AI-powered video editor with FFMPEG, Remotion, & Obsidian Agents Baked in - POWERED BY JEV ",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/template-code-hike",
+    "clone_url": "https://github.com/remotion-dev/template-code-hike.git",
+    "stars": 224,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Beautiful code snippet animations",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "kingselyjoe/video-shotcraft-dsh",
+    "clone_url": "https://github.com/kingselyjoe/video-shotcraft-dsh.git",
+    "stars": 206,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "description": "面向 DeepSeek Harness 的电影感产品视频 Agent Skill，包含 152 张镜头配方卡、Remotion 模板、代码组件和音频资产。",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/html-in-canvas",
+    "clone_url": "https://github.com/remotion-dev/html-in-canvas.git",
+    "stars": 199,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "jianxinss/iching-64-motion",
+    "clone_url": "https://github.com/jianxinss/iching-64-motion.git",
+    "stars": 180,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "《易经》六十四卦结构动画 · I Ching 64 Hexagrams motion graphics, made entirely with code (Remotion + React)",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/template-prompt-to-video",
+    "clone_url": "https://github.com/remotion-dev/template-prompt-to-video.git",
+    "stars": 179,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Create a story with images and voiceover from a prompt",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "itsjwill/vanta",
+    "clone_url": "https://github.com/itsjwill/vanta.git",
+    "stars": 178,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Open source AI video engine built on Remotion. Voice cloning, AI avatars, animated captions, text-to-video (Wan 2.2/LTX), AI music, video editor, timeline, 100+ transitions. Free Synthesia, HeyGen, Runway, CapCut, Descript, ElevenLabs alternative. $0.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "notivn/AIEV",
+    "clone_url": "https://github.com/notivn/AIEV.git",
+    "stars": 165,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Automatic AI video editing. Claude directs HyperFrames (HTML + GSAP motion graphics) and Remotion (timeline assembly) to turn raw footage into a finished MP4 - transcript, kinetic typography, karaoke subtitles, sound effects. Self-hosted, supervised from a web dashboard on port 6868.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "buainoai/remotion-skills",
+    "clone_url": "https://github.com/buainoai/remotion-skills.git",
+    "stars": 163,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Remotion 最佳实践技能库 - 使用 React 创建视频的完整指南",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "sambowenhughes/a-react-video-editor",
+    "clone_url": "https://github.com/sambowenhughes/a-react-video-editor.git",
+    "stars": 161,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Free video editor built using Next.js & Remotion. This project serves as a foundation for video editing capabilities and is a simplified version of the full-featured https://www.reactvideoeditor.com.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "larashero3-dotcom/lieflat-code-video",
+    "clone_url": "https://github.com/larashero3-dotcom/lieflat-code-video.git",
+    "stars": 155,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Create product launch films with AI and code. Built with Remotion, with motion examples, reusable components and a ready-to-run workflow.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "notivn/AIEVv2",
+    "clone_url": "https://github.com/notivn/AIEVv2.git",
+    "stars": 149,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Automatic AI video editing: Claude directs HyperFrames (HTML + GSAP motion graphics) and Remotion (timeline assembly). Karaoke subtitles, kinetic typography, sound effects, a timeline editor, text-to-video, video translation and dubbing - self-hosted web dashboard, built for Vietnamese.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "derek-zhuolin/motion-skill",
+    "clone_url": "https://github.com/derek-zhuolin/motion-skill.git",
+    "stars": 142,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "不出镜，用文案或录音把想法做成视频。Script- or voice-driven motion graphics with Codex and Remotion: real footage, captions, editable projects and 96 motion studies.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "bilibili/carocut",
+    "clone_url": "https://github.com/bilibili/carocut.git",
+    "stars": 135,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Multi-Agent 的视频制作助手，基于 OpenCode AI SDK 和 Remotion 构建。",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "codedbytahir/motionforge",
+    "clone_url": "https://github.com/codedbytahir/motionforge.git",
+    "stars": 133,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "MotionForge - Free open-source Remotion alternative for programmatic video creation with React. Create motion graphics, animations, and videos using code. No commercial license needed. Features 70+ effects, spring physics, 3D transforms, WebCodecs export, Next.js integration, TypeScript-first. 100% free forever.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "runesleo/claude-video-kit",
+    "clone_url": "https://github.com/runesleo/claude-video-kit.git",
+    "stars": 130,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Agent Skill + Remotion pipeline: brief/script → review receipt → narrated 9:16 explainer. RC: video-explainer skill.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/template-next-app-dir",
+    "clone_url": "https://github.com/remotion-dev/template-next-app-dir.git",
+    "stars": 127,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Next.js template for programmatic video apps",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/template-three",
+    "clone_url": "https://github.com/remotion-dev/template-three.git",
+    "stars": 127,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "⚛️  🎥 3️⃣  A minimal boilerplate for Remotion + React Three Fiber",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "jhartquist/claude-remotion-kickstart",
+    "clone_url": "https://github.com/jhartquist/claude-remotion-kickstart.git",
+    "stars": 125,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Create videos programmatically with Claude Code and Remotion",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Mr-funny/hbg-hanzi-chaizi-video",
+    "clone_url": "https://github.com/Mr-funny/hbg-hanzi-chaizi-video.git",
+    "stars": 124,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "用 Remotion + Edge TTS 制作上方逐笔写字、下方趣味拆字变形的 9:16 汉字短视频",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/claude-code-plugin",
+    "clone_url": "https://github.com/remotion-dev/claude-code-plugin.git",
+    "stars": 116,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Remotion Agent Skills for Claude Code",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "luoluoluo22/AIcut",
+    "clone_url": "https://github.com/luoluoluo22/AIcut.git",
+    "stars": 114,
+    "language": "TypeScript",
+    "license": null,
+    "description": "AI Native Video Engine based on Remotion",
+    "default_branch": "master",
+    "source": "github-search"
+  },
+  {
+    "full_name": "liancheng-zcy/remotion-com-skills",
+    "clone_url": "https://github.com/liancheng-zcy/remotion-com-skills.git",
+    "stars": 107,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "remotion 常用组件库 + 自定义skills",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "8533502-dev/deepseek-opus-motion-skill",
+    "clone_url": "https://github.com/8533502-dev/deepseek-opus-motion-skill.git",
+    "stars": 105,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "让 DeepSeek 用和 Claude Opus 5.5 同样的提示词做出接近的 Remotion 动效视频 · A skill for Opus-parity motion design",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "JonnyBurger/remotion-wrapped",
+    "clone_url": "https://github.com/JonnyBurger/remotion-wrapped.git",
+    "stars": 104,
+    "language": "TypeScript",
+    "license": null,
+    "description": "🎶 Spotify Wrapped recreated in Remotion 🎥",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "naveen-annam/creativly.ai-brand-video-remotion",
+    "clone_url": "https://github.com/naveen-annam/creativly.ai-brand-video-remotion.git",
+    "stars": 96,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Creativly.ai brand video — 17 cinematic scenes, 13 transitions, 12,000+ lines of React. Built with Remotion + Claude Code + Remotion Best Practices Skill.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "designcombo/remotion-timeline",
+    "clone_url": "https://github.com/designcombo/remotion-timeline.git",
+    "stars": 94,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Remotion Timeline",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "riaz37/remotion-ui",
+    "clone_url": "https://github.com/riaz37/remotion-ui.git",
+    "stars": 94,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Production-ready motion for Remotion. Source you own.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/brand",
+    "clone_url": "https://github.com/remotion-dev/brand.git",
+    "stars": 93,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Logo and brand elements of Remotion, created in Remotion.",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "EveryInc/product-launch-video",
+    "clone_url": "https://github.com/EveryInc/product-launch-video.git",
+    "stars": 90,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Claude Code skill + Remotion scaffold for building polished product launch videos.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "luispablovillasenor-afk/shorts-animados-claude",
+    "clone_url": "https://github.com/luispablovillasenor-afk/shorts-animados-claude.git",
+    "stars": 89,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Skill gratis para Claude Code: shorts animados 3D virales (personajes 2D en un mundo 3D) con three.js + Remotion. En español.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Godzilla675/clip-js-copilot",
+    "clone_url": "https://github.com/Godzilla675/clip-js-copilot.git",
+    "stars": 84,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "online video editor built with nextjs, remotion and ffmpeg (web assembly port) for render.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "noamdorr/saas-product-demo-video",
+    "clone_url": "https://github.com/noamdorr/saas-product-demo-video.git",
+    "stars": 83,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Skill for shipping a 20-45s SaaS product demo video in Remotion. Built and used in production with Claude Code; methodology is LLM-agnostic.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "AISEO-VirtualabDigital/mcp-video-editor",
+    "clone_url": "https://github.com/AISEO-VirtualabDigital/mcp-video-editor.git",
+    "stars": 81,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Wag na kayo magbayad ng 5k PHP. Ito na — libre. MCP server for CapCut + OpenCut from Cursor, Claude, Codex, Antigravity, OpenCode, KiloCode, Qwen Code and ZCode. 59 tools: timeline editing, effects catalog, voiceover (OpenAI/ElevenLabs), Remotion/HyperFrames render. Premiere/Filmora export is BETA and untested. Dry-run safe.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "moritzkremb/framejam",
+    "clone_url": "https://github.com/moritzkremb/framejam.git",
+    "stars": 79,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Make videos with your coding agent: pick a style, then point at the frame and say what to change. Works with Hyperframes, Remotion or any video tool, over MCP.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/template-helloworld",
+    "clone_url": "https://github.com/remotion-dev/template-helloworld.git",
+    "stars": 78,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Starting point for a new Remotion project. Run `npm init video` to get this template!",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "ahmadaryanto/stickman-story",
+    "clone_url": "https://github.com/ahmadaryanto/stickman-story.git",
+    "stars": 78,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Simplified educational starter kit for stickman documentary videos in Remotion (React, TypeScript)",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Hainrixz/video-editor-architect",
+    "clone_url": "https://github.com/Hainrixz/video-editor-architect.git",
+    "stars": 75,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Clónalo, ábrelo en Claude Code y un agente te guía para entrenar tu propio estilo de edición de reels. Claude dirige, Remotion renderiza. macOS y Windows, ES/EN. Por @soyenriquerocha · tododeia.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "lifeprompt-team/remotion-scenes",
+    "clone_url": "https://github.com/lifeprompt-team/remotion-scenes.git",
+    "stars": 74,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "201+ professional motion graphics scenes for Remotion - Text, Shapes, Transitions, Effects, UI, and more",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "motalim-ai/motion-starter-kit",
+    "clone_url": "https://github.com/motalim-ai/motion-starter-kit.git",
+    "stars": 74,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "اصنع فيديو موشن جرافيك بـ Remotion من أي فيديو مرجعي. نفس القواعد لـ Claude Code وCodex وAntigravity.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "sub-level/marketing-videos",
+    "clone_url": "https://github.com/sub-level/marketing-videos.git",
+    "stars": 72,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Make marketing videos with a coding agent: Remotion + Claude Code skills + the AI footage pipeline behind our launch films",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "OrenFang/orencut",
+    "clone_url": "https://github.com/OrenFang/orencut.git",
+    "stars": 71,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "OrenCut · 33 可编辑的静音 Remotion 动效组件，附可视化预览和 Agent Skill。",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "hylarucoder/remotion-bar-race-chart",
+    "clone_url": "https://github.com/hylarucoder/remotion-bar-race-chart.git",
+    "stars": 71,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "howoneai/xiaolin-explainer-packaging",
+    "clone_url": "https://github.com/howoneai/xiaolin-explainer-packaging.git",
+    "stars": 71,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "小Lin说风格讲解视频包装 skill：Remotion 版式组件、关键词计时分镜、混音、逐帧质检、资料检索（非官方）",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "mcp-use/remotion-mcp-app",
+    "clone_url": "https://github.com/mcp-use/remotion-mcp-app.git",
+    "stars": 67,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "MCP App for creating animated Remotion video compositions with a live interactive player and editing layer",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "ali-abassi/remotion-templates",
+    "clone_url": "https://github.com/ali-abassi/remotion-templates.git",
+    "stars": 66,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Curated Remotion video templates for Claude Code and AI coding agents - captions, visualizers, effects, transitions",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "norahe0304-art/30x-video",
+    "clone_url": "https://github.com/norahe0304-art/30x-video.git",
+    "stars": 65,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "One URL in, an agency-grade launch video out. A Claude Code skill (Remotion + React) with a 16-law taste codex — 12 brands, 12 worlds, zero templates.",
+    "default_branch": "master",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/template-next-pages-dir",
+    "clone_url": "https://github.com/remotion-dev/template-next-pages-dir.git",
+    "stars": 62,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Next.js template for programmatic video apps",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "deenukhan/stick-figure-shorts",
+    "clone_url": "https://github.com/deenukhan/stick-figure-shorts.git",
+    "stars": 61,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Claude Code skill: 20-40 s stick-figure story shorts drawn in code (Remotion) and voiced with ElevenLabs",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/template-next-app-dir-tailwind",
+    "clone_url": "https://github.com/remotion-dev/template-next-app-dir-tailwind.git",
+    "stars": 58,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Official Remotion+NextJS+TailwindCSS template",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/recorder",
+    "clone_url": "https://github.com/remotion-dev/recorder.git",
+    "stars": 56,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Video production for developers",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/template-still",
+    "clone_url": "https://github.com/remotion-dev/template-still.git",
+    "stars": 49,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Create still images with Remotion",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "zz41354899/SwiftClip",
+    "clone_url": "https://github.com/zz41354899/SwiftClip.git",
+    "stars": 49,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Production-ready Remotion templates and Claude Code workflow for storyboard-driven video generation.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/github-unwrapped-2021",
+    "clone_url": "https://github.com/remotion-dev/github-unwrapped-2021.git",
+    "stars": 46,
+    "language": "TypeScript",
+    "license": null,
+    "description": "The source code for #GitHubUnwrapped 2021",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/mapbox-example",
+    "clone_url": "https://github.com/remotion-dev/mapbox-example.git",
+    "stars": 41,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Remotion Mapbox example",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/template-react-router",
+    "clone_url": "https://github.com/remotion-dev/template-react-router.git",
+    "stars": 40,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A Remotion SaaS template with React Router 7 + Remotion Lambda",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/typewriter",
+    "clone_url": "https://github.com/remotion-dev/typewriter.git",
+    "stars": 38,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A basic Typewriter effect.",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/codex-plugin",
+    "clone_url": "https://github.com/remotion-dev/codex-plugin.git",
+    "stars": 33,
+    "language": "JavaScript",
+    "license": "MIT",
+    "description": "Remotion OpenAI Codex Plugin",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "degueba/onda",
+    "clone_url": "https://github.com/degueba/onda.git",
+    "stars": 33,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Open-source motion graphics components for Remotion — copy-paste, fully yours, beautifully animated. Build videos with code.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/template-music-visualization",
+    "clone_url": "https://github.com/remotion-dev/template-music-visualization.git",
+    "stars": 28,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A template that turns music snippets into videos that can be posted on Social Media.",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/react-native-demo",
+    "clone_url": "https://github.com/remotion-dev/react-native-demo.git",
+    "stars": 27,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/gl-transitions",
+    "clone_url": "https://github.com/remotion-dev/gl-transitions.git",
+    "stars": 27,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "master",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/our-recorder",
+    "clone_url": "https://github.com/remotion-dev/our-recorder.git",
+    "stars": 26,
+    "language": "TypeScript",
+    "license": null,
+    "description": "The repository for all of our social media videos",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "DuongVuIT/video-short-animation",
+    "clone_url": "https://github.com/DuongVuIT/video-short-animation.git",
+    "stars": 26,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Code-first cartoon video studio: 2D characters in a painted 3D world with Remotion + three.js, local TTS with word-level timing, synthesized music, parallel GPU rendering on Modal. Shorts 9:16 and long-form 16:9, no AI video generator.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/library-starter",
+    "clone_url": "https://github.com/remotion-dev/library-starter.git",
+    "stars": 25,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Starter template for creating your own Remotion library",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/cloudflare-containers-demo",
+    "clone_url": "https://github.com/remotion-dev/cloudflare-containers-demo.git",
+    "stars": 25,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Rendering a Remotion video on Cloudflare Containers",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/anime-example",
+    "clone_url": "https://github.com/remotion-dev/anime-example.git",
+    "stars": 25,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Example of using Anime.JS in Remotion",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/template-skia",
+    "clone_url": "https://github.com/remotion-dev/template-skia.git",
+    "stars": 25,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A Remotion starter template with React Native Skia included",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "GurYN/vibe-motion",
+    "clone_url": "https://github.com/GurYN/vibe-motion.git",
+    "stars": 25,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Vibe Motion is a \"Vibe Coding\" application for motion design video creation. It enables users to create professional videos by describing what they want in natural language, powered by Claude Code (Anthropic's AI coding assistant) and Remotion (React-based programmatic video framework).",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "shreefentsar/remotion-video-toolkit",
+    "clone_url": "https://github.com/shreefentsar/remotion-video-toolkit.git",
+    "stars": 25,
+    "language": "TypeScript",
+    "license": null,
+    "description": "🎬 Remotion Video Toolkit — AI agent skill for programmatic video creation with React. Covers animations, rendering, captions, 3D, charts, and more. PRs welcome!",
+    "default_branch": "master",
+    "source": "github-search"
+  },
+  {
+    "full_name": "peichh/motion-muse",
+    "clone_url": "https://github.com/peichh/motion-muse.git",
+    "stars": 24,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Agent skill: Thai motion videos with Video Shotcraft + Remotion + awesome-ai-motion, self-installing, royalty-free sound sources",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/transitions-video",
+    "clone_url": "https://github.com/remotion-dev/transitions-video.git",
+    "stars": 23,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Promo video for @remotion/transitions",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "gregonarash/rewind-table",
+    "clone_url": "https://github.com/gregonarash/rewind-table.git",
+    "stars": 23,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Rewind Table is a tool to create programmatic videos using Airtable as data source and Remotion for animation and rendering",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Curvable/motion",
+    "clone_url": "https://github.com/Curvable/motion.git",
+    "stars": 23,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Premium open source motion components for Remotion. Fourteen scenes driving Curvable's launch video templates, MIT licensed.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Devessier/speaker-scene-video",
+    "clone_url": "https://github.com/Devessier/speaker-scene-video.git",
+    "stars": 22,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Generate a video from a podcast episode with Remotion and AI",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Vibha-Ramprakash/remotion-cinematic-skill",
+    "clone_url": "https://github.com/Vibha-Ramprakash/remotion-cinematic-skill.git",
+    "stars": 22,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Build premium kinetic product videos in Remotion. A Claude Code skill with 8 scene templates, 10 motion primitives, 7 pattern docs, and a problem→solution→payoff video arc. Outputs 16:9 + 9:16 MP4 + thumbnail PNGs.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/trailer-2-0",
+    "clone_url": "https://github.com/remotion-dev/trailer-2-0.git",
+    "stars": 21,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "master",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "AmazingAng/ccvideo",
+    "clone_url": "https://github.com/AmazingAng/ccvideo.git",
+    "stars": 21,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Claude-style promo videos from ground-truth captures — a Claude Code skill (Remotion)",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "locomotion-pro/locomotion",
+    "clone_url": "https://github.com/locomotion-pro/locomotion.git",
+    "stars": 21,
+    "language": "TypeScript",
+    "license": null,
+    "description": "62 free Remotion templates and examples. SaaS, text animations, data viz, product tours. Copy the code, edit the props, render the video.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "soundza/soundkit",
+    "clone_url": "https://github.com/soundza/soundkit.git",
+    "stars": 21,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Free CC0 sound effects for video and UI, added with one shadcn command: 250 sounds and music beds for Remotion and React that land on the exact frame, plus SoundKit UI, four styles of app sounds for clicks, toggles, success and errors.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/d3-example",
+    "clone_url": "https://github.com/remotion-dev/d3-example.git",
+    "stars": 20,
+    "language": "TypeScript",
+    "license": null,
+    "description": "An example for D3.JS in Remotion",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "cclank/lanshu-html2video-skill",
+    "clone_url": "https://github.com/cclank/lanshu-html2video-skill.git",
+    "stars": 20,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Turn web articles into polished 1080p videos with Codex and Remotion",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "neutral-Stage/remotion-captioneer",
+    "clone_url": "https://github.com/neutral-Stage/remotion-captioneer.git",
+    "stars": 20,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Drop-in animated captions for Remotion. Audio to word-level synced subtitle components.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "JonnyBurger/whats-new-in-remotion",
+    "clone_url": "https://github.com/JonnyBurger/whats-new-in-remotion.git",
+    "stars": 20,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Video for Remotion YouTube channel, edited with Claude Code",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/template-overlay",
+    "clone_url": "https://github.com/remotion-dev/template-overlay.git",
+    "stars": 19,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A template for making overlays for use in traditional video editing programs",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/apple-wow-tutorial",
+    "clone_url": "https://github.com/remotion-dev/apple-wow-tutorial.git",
+    "stars": 19,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Recreate an Apple animation in Remotion!",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "elfrontend-org/video-wizard",
+    "clone_url": "https://github.com/elfrontend-org/video-wizard.git",
+    "stars": 18,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Open-source, self-hosted AI toolkit for short-form video: find viral clips with GPT-4o, generate Whisper subtitles and render vertical videos with Remotion. Next.js, FastAPI, PostgreSQL. Docker-ready.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "imtamiliniyan/claude-video-skills",
+    "clone_url": "https://github.com/imtamiliniyan/claude-video-skills.git",
+    "stars": 18,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Video-editing automation for Claude Code, built on Remotion. Start at /make-video: transcription, beat-timed graphics plans, captions, b-roll, zooms, and a full audio score - end to end.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "RajaskaJanuardani/motion-craft",
+    "clone_url": "https://github.com/RajaskaJanuardani/motion-craft.git",
+    "stars": 18,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "After Effects-grade Motion Graphics & Humanized Video Editing skill for Remotion: 43 styles, C1 spline camera, seamless transitions, and 48kHz procedural audio",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/video-with-jump-cuts",
+    "clone_url": "https://github.com/remotion-dev/video-with-jump-cuts.git",
+    "stars": 17,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Use a video and cut out portions of it without re-mounting the video inbetween.",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/template-render-server",
+    "clone_url": "https://github.com/remotion-dev/template-render-server.git",
+    "stars": 16,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A Remotion project with a Express.js rendering server",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/morph-text",
+    "clone_url": "https://github.com/remotion-dev/morph-text.git",
+    "stars": 16,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Morph Text in Remotion",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/motion-blur-example",
+    "clone_url": "https://github.com/remotion-dev/motion-blur-example.git",
+    "stars": 16,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Example of Motion Blur",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "JohnChow90/video-shotcraft",
+    "clone_url": "https://github.com/JohnChow90/video-shotcraft.git",
+    "stars": 16,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "description": "Cinema-grade product video skill: 157 shot recipe cards + Remotion templates + 2.5D camera moves + sound design (originally by Vincentwei1021)",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "johannships/reels-engine",
+    "clone_url": "https://github.com/johannships/reels-engine.git",
+    "stars": 16,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Automated short-form video machine: trend research → scripts vs a craft bible → HeyGen avatar clone → Remotion graphics → frame-level QA gate → Telegram approval. MIT.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "thecmdrunner/fireship-remotion-intro",
+    "clone_url": "https://github.com/thecmdrunner/fireship-remotion-intro.git",
+    "stars": 16,
+    "language": "TypeScript",
+    "license": null,
+    "description": "An attempt to create  Fireship Code Report videos in  React via  Remotion.",
+    "default_branch": "master",
+    "source": "github-search"
+  },
+  {
+    "full_name": "wendymardigian-prog/Editor-IA-Pro",
+    "clone_url": "https://github.com/wendymardigian-prog/Editor-IA-Pro.git",
+    "stars": 15,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "AI-powered video editor built with Remotion and Claude Code",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "ShaungBhone/ricapilo",
+    "clone_url": "https://github.com/ShaungBhone/ricapilo.git",
+    "stars": 15,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Open-source Burmese AI recap workspace: find short videos, write Burmese recaps, add AI narration and captions, and export MP4. Laravel + Next.js + Remotion, runs with Docker.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "syklayou-glitch/video-shotcraft",
+    "clone_url": "https://github.com/syklayou-glitch/video-shotcraft.git",
+    "stars": 15,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "description": "An AI agent skill for crafting cinematic product videos with Remotion: 152 shot recipe cards, 2.5D camera moves, beat-synced cuts, and film-grade SFX.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "imjszhang/awesome-code-video",
+    "clone_url": "https://github.com/imjszhang/awesome-code-video.git",
+    "stars": 15,
+    "language": "TypeScript",
+    "license": "CC0-1.0",
+    "description": "Curated video-as-code templates, motion graphics, animation recipes and visual styles. Build product demos, explainers and data stories with Remotion, HyperFrames, Manim, GSAP and Three.js.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "zephyr4123/kineto",
+    "clone_url": "https://github.com/zephyr4123/kineto.git",
+    "stars": 15,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "An agent-first video studio built on Remotion. Clone it, point your coding agent at it, get real MP4s — every video, asset and render tracked.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "jammaru/launch-video-craft",
+    "clone_url": "https://github.com/jammaru/launch-video-craft.git",
+    "stars": 15,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Agent Skill for creating polished product launch videos with real UI using Remotion. For Cursor, Claude Code, Codex, and Copilot.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/trailer-lambda",
+    "clone_url": "https://github.com/remotion-dev/trailer-lambda.git",
+    "stars": 14,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/shorts-customizer",
+    "clone_url": "https://github.com/remotion-dev/shorts-customizer.git",
+    "stars": 14,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/4-0-trailer",
+    "clone_url": "https://github.com/remotion-dev/4-0-trailer.git",
+    "stars": 14,
+    "language": "TypeScript",
+    "license": null,
+    "description": "The intro for the Remotion 4.0 keynote and some overlays for it",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "avibn/electron-vite-remotion",
+    "clone_url": "https://github.com/avibn/electron-vite-remotion.git",
+    "stars": 14,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "An example project combining Electron, Vite, and Remotion for building video applications.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "WiseWong6/claude-video-editing-remotion",
+    "clone_url": "https://github.com/WiseWong6/claude-video-editing-remotion.git",
+    "stars": 14,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Remotion recreation of a hand-drawn video editing animation, with editable SVG scenes and offline preview",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "luis-ar/editor-video",
+    "clone_url": "https://github.com/luis-ar/editor-video.git",
+    "stars": 14,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Online react video editor using remotion. Capcut and canva clone.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "madhavsomani/animation-skills",
+    "clone_url": "https://github.com/madhavsomani/animation-skills.git",
+    "stars": 14,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Animation and video-style skills for Claude Code / Codex, built during Madhav Somani's content-creation journey: storyboards, styles and working Remotion/HyperFrames templates.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "satelllte/remotion-template",
+    "clone_url": "https://github.com/satelllte/remotion-template.git",
+    "stars": 14,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "A template for crafting programmatic videos, tailored to personal preferences.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Fardeen26/launch-video-kit",
+    "clone_url": "https://github.com/Fardeen26/launch-video-kit.git",
+    "stars": 14,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Claude Code skill + Remotion template for fast, meme-native product launch videos made from real product recordings, beat-synced music and SFX. The workflow behind the Rotware launch film.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/animated-emoji",
+    "clone_url": "https://github.com/remotion-dev/animated-emoji.git",
+    "stars": 13,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Assets for the Remotion `<AnimatedEmoji>` component",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "Rakshath66/AdGen",
+    "clone_url": "https://github.com/Rakshath66/AdGen.git",
+    "stars": 13,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "🚀 Turn any product URL into a professional AI-generated video ad using GPT-4, Remotion, and Puppeteer — a full-stack project that automates ad creation in minutes.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "lgastler/remix-remotion-demo",
+    "clone_url": "https://github.com/lgastler/remix-remotion-demo.git",
+    "stars": 13,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A little demo using remix resource routes to render a dynamic Remotion video!",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/template-vercel",
+    "clone_url": "https://github.com/remotion-dev/template-vercel.git",
+    "stars": 12,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Next.js template for rendering Remotion videos with Vercel Sandbox",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/text-warping",
+    "clone_url": "https://github.com/remotion-dev/text-warping.git",
+    "stars": 12,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Demo of the capabilities of the new warpPath() API!",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "clawnify/OpenVideo",
+    "clone_url": "https://github.com/clawnify/OpenVideo.git",
+    "stars": 12,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Programmatic video creation powered by Remotion — Studio editor + API on Cloudflare Workers",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "naveen-annam/creativly.ai-higgsfield-video-remotion",
+    "clone_url": "https://github.com/naveen-annam/creativly.ai-higgsfield-video-remotion.git",
+    "stars": 12,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Creativly.ai's open-source, frame-accurate recreation of the Higgsfield launch video — built entirely in Remotion (React + TypeScript).",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "clear2x/ContentFlow",
+    "clone_url": "https://github.com/clear2x/ContentFlow.git",
+    "stars": 12,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "🎬 AI 驱动的视频生成引擎 | 基于 Remotion 的技术教程视频组件库",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/tone-js-example",
+    "clone_url": "https://github.com/remotion-dev/tone-js-example.git",
+    "stars": 11,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A small song with Remotion + Tune.JS",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/chrome-build-instructions",
+    "clone_url": "https://github.com/remotion-dev/chrome-build-instructions.git",
+    "stars": 11,
+    "language": "Python",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/css-animation-play-state",
+    "clone_url": "https://github.com/remotion-dev/css-animation-play-state.git",
+    "stars": 11,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Controlling CSS animations from Remotion",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "programmersd21/frame_studio",
+    "clone_url": "https://github.com/programmersd21/frame_studio.git",
+    "stars": 11,
+    "language": "TypeScript",
+    "license": null,
+    "description": "🏃 Frame Studio - AI-powered motion graphics generator. Write a prompt, get production-ready Remotion videos with Gemini. TypeScript-validated, direct MP4 download.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Tejashmakwana/astra-atomik-launch-video",
+    "clone_url": "https://github.com/Tejashmakwana/astra-atomik-launch-video.git",
+    "stars": 11,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "Reproducible Remotion source for the Astra-made Atomik launch film. Local assets, render scripts, final video and verification. ",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "jsongo/open-motion",
+    "clone_url": "https://github.com/jsongo/open-motion.git",
+    "stars": 11,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "OpenMotion is a high-performance, open-source alternative to Remotion. It empowers you to build frame-perfect videos using familiar React components, hooks, and CSS libraries. From automated marketing to dynamic data visualizations, OpenMotion provides a robust engine to programmatically render your React code into high-quality MP4s.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/animated-captions",
+    "clone_url": "https://github.com/remotion-dev/animated-captions.git",
+    "stars": 10,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A set of styles for animated captions, ideal for short-form videos",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/3d-text",
+    "clone_url": "https://github.com/remotion-dev/3d-text.git",
+    "stars": 10,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "sesang06/VIBE_CODING_VIDEO",
+    "clone_url": "https://github.com/sesang06/VIBE_CODING_VIDEO.git",
+    "stars": 10,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Remotion video project - 바이브 코딩 개발자 스토리",
+    "default_branch": "master",
+    "source": "github-search"
+  },
+  {
+    "full_name": "aaurelions/vidosy",
+    "clone_url": "https://github.com/aaurelions/vidosy.git",
+    "stars": 10,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A declarative video generator using Remotion.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "htlin222/vox-styled-reels",
+    "clone_url": "https://github.com/htlin222/vox-styled-reels.git",
+    "stars": 10,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Vox-styled board-review flashcard videos, programmatically rendered with Remotion — TTS karaoke narration, paper-collage aesthetic, auto-released via GitHub Actions",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "fulltilt/ai-video-shorts-generator",
+    "clone_url": "https://github.com/fulltilt/ai-video-shorts-generator.git",
+    "stars": 10,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Video Shorts Generator using AI (Google Gemini for scripts, Google text to speech for audio, AssemblyAI for captions,  Replicate for images and Remotion for video. Also used Firebase for asset storage.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Vibetool/talking-head-video",
+    "clone_url": "https://github.com/Vibetool/talking-head-video.git",
+    "stars": 10,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Turn a 口播/talking-head video + script into a polished vertical explainer — synced subtitles, animated Remotion knowledge graphics, and a circular PiP avatar. A Claude Agent Skill.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "playlikemen/roblox-reels-skill",
+    "clone_url": "https://github.com/playlikemen/roblox-reels-skill.git",
+    "stars": 10,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Claude skills for making vertical story reels in code: Roblox-style 'In this town' shorts, cartoon 3D shorts, word-synced captions and Minecraft shorts. three.js + Remotion, no AI video generator.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "stardustv01/chai-studio",
+    "clone_url": "https://github.com/stardustv01/chai-studio.git",
+    "stars": 10,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "description": "Chai Studio is an Apache-2.0, local-first video editor that unifies Remotion and HyperFrames in one timeline. Its CLI lets coding agents inspect projects, make revision-backed edits, render media, and exchange review feedback.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/agent-plugin",
+    "clone_url": "https://github.com/remotion-dev/agent-plugin.git",
+    "stars": 9,
+    "language": "JavaScript",
+    "license": "MIT",
+    "description": "Portable Remotion Agent Plugin for compatible coding agents",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "ElSalvatore-sys/video-editor-plugin",
+    "clone_url": "https://github.com/ElSalvatore-sys/video-editor-plugin.git",
+    "stars": 9,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Claude Code plugin for AI-assisted video editing using ffmpeg and Remotion",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "crawfordxx/paper-cut-video-skill",
+    "clone_url": "https://github.com/crawfordxx/paper-cut-video-skill.git",
+    "stars": 9,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Script-driven Chinese paper-cut explainer videos with content-matched characters, Remotion, Doubao TTS, and semantic captions",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "kelano86/style-studio-engine",
+    "clone_url": "https://github.com/kelano86/style-studio-engine.git",
+    "stars": 9,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "The video engine behind Style Studio: six editing styles, and Claude Code skills that edit talking-head videos in them, rendered with Remotion.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "pahund/zoom-background-videos",
+    "clone_url": "https://github.com/pahund/zoom-background-videos.git",
+    "stars": 9,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Background videos for Zoom calls, made with Remotion",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "diko0071/remotion-video-skills",
+    "clone_url": "https://github.com/diko0071/remotion-video-skills.git",
+    "stars": 9,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Remotion video factory: deterministic product videos as code, with a reusable motion kit and measured-replica tooling",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "generalizingai/claude-animated-documentary-skill",
+    "clone_url": "https://github.com/generalizingai/claude-animated-documentary-skill.git",
+    "stars": 9,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Free Claude skill: make cartoon documentaries entirely in code (no AI video). Characters, layered sets, camera and edit in Remotion; ElevenLabs narration.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "JesseEisenbart/video-effects-skill",
+    "clone_url": "https://github.com/JesseEisenbart/video-effects-skill.git",
+    "stars": 9,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "18 Remotion video-editing effects for talking-head footage, packaged as a Claude skill",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Dryxio/effects-skill",
+    "clone_url": "https://github.com/Dryxio/effects-skill.git",
+    "stars": 9,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "/effects : 36 effets vidéo pour tes clips face caméra, montés par Claude Code (Remotion + détourage BiRefNet)",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "ydnax404/remotion-dataset",
+    "clone_url": "https://github.com/ydnax404/remotion-dataset.git",
+    "stars": 9,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "description": "",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/remotion-three-gltf-example",
+    "clone_url": "https://github.com/remotion-dev/remotion-three-gltf-example.git",
+    "stars": 8,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Demo using useGLTF",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/three-particles",
+    "clone_url": "https://github.com/remotion-dev/three-particles.git",
+    "stars": 8,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Remotion adaptation of https://github.com/winkerVSbecks/3d-particle-effects-demo as reqeusted in Discord",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/contribution-graph-vercel",
+    "clone_url": "https://github.com/remotion-dev/contribution-graph-vercel.git",
+    "stars": 8,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "naveen-annam/creativly.ai-magnific-video-remotion",
+    "clone_url": "https://github.com/naveen-annam/creativly.ai-magnific-video-remotion.git",
+    "stars": 8,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Creativly.ai's open-source, frame-accurate recreation of the Magnific launch video — built entirely in Remotion (React + TypeScript).",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "jaebong-human/audiobook-gen",
+    "clone_url": "https://github.com/jaebong-human/audiobook-gen.git",
+    "stars": 8,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "AI-powered audiobook video generator using GPT-4, DALL-E, Typecast TTS, and Remotion",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "kelano86/style-short",
+    "clone_url": "https://github.com/kelano86/style-short.git",
+    "stars": 8,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "A free Claude Code skill: make an animated Short in any channel's style from three of its videos and your own idea, keep their rules, make the rest yours, then let Claude improve it in rounds. three.js + Remotion. MIT.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "PowerUpSkills/remotion-creator-toolkit",
+    "clone_url": "https://github.com/PowerUpSkills/remotion-creator-toolkit.git",
+    "stars": 8,
+    "language": "TypeScript",
+    "license": null,
+    "description": "🎥 Complete toolkit for creators to build automated social media content, ads, and personalized videos with Remotion and React. ",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/cursor-plugin",
+    "clone_url": "https://github.com/remotion-dev/cursor-plugin.git",
+    "stars": 7,
+    "language": "JavaScript",
+    "license": "MIT",
+    "description": "Remotion Agent Plugin for Cursor",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/lambda-php-sdk",
+    "clone_url": "https://github.com/remotion-dev/lambda-php-sdk.git",
+    "stars": 7,
+    "language": "PHP",
+    "license": null,
+    "description": "PHP library for invoking Remotion Lambda",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/timing-functions",
+    "clone_url": "https://github.com/remotion-dev/timing-functions.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Source code for the video about timing functions",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/light-leak-example",
+    "clone_url": "https://github.com/remotion-dev/light-leak-example.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/webcodecs-benchmark",
+    "clone_url": "https://github.com/remotion-dev/webcodecs-benchmark.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Comparing speed of `@remotion/webcodecs` and FFmpeg.wasm",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "floomhq/opencut",
+    "clone_url": "https://github.com/floomhq/opencut.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Open-source AI video production engine. Code-driven video editing with Whisper subtitles, React components, and Remotion rendering.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "dsomel21/remotion-yard",
+    "clone_url": "https://github.com/dsomel21/remotion-yard.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "📹 Make videos with React and... upload them to Vidyard.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Ashref-dev/openmotion",
+    "clone_url": "https://github.com/Ashref-dev/openmotion.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Convert screenshots into cinematic animated videos using Remotion",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "hardikmodi1/remotion-instagram",
+    "clone_url": "https://github.com/hardikmodi1/remotion-instagram.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Create video of your Instagram profile with remotion",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "stivenrosales/video-animacion-stiven",
+    "clone_url": "https://github.com/stivenrosales/video-animacion-stiven.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "description": "Code-driven video editing and animation for vertical social video (Remotion + FFmpeg + Whisper)",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "meetmati-ai/MATI-teaser",
+    "clone_url": "https://github.com/meetmati-ai/MATI-teaser.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": null,
+    "description": "88s startup launch video built with Remotion + Claude Code. Fork it, rebrand it, ship your own. Zero After Effects.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "ashrafchowdury/programatic-demo",
+    "clone_url": "https://github.com/ashrafchowdury/programatic-demo.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Product demo videos, generated from code. Playwright records a real flow; Remotion adds a Screen Studio-style camera — zoom on click, easing, motion blur and a vector cursor.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Fizh411/hermes-video-ai",
+    "clone_url": "https://github.com/Fizh411/hermes-video-ai.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "AI-powered 3D kids video pipeline — Remotion + Three.js + Hermes Gateway. Built for Indonesian TikTok creators",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "jinjin1/scenewright",
+    "clone_url": "https://github.com/jinjin1/scenewright.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Claude Code-native pipeline: a source text → narrated, Remotion-rendered YouTube explainer video. Any topic, ~$0/video, local Korean TTS (Supertonic), JSON-as-contract stages.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Mr-funny/bilingual-kids-story-video",
+    "clone_url": "https://github.com/Mr-funny/bilingual-kids-story-video.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Turn any theme into a narrated bilingual children's story video with ImageGen, Edge TTS and Remotion.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "mykeels/remotion-microfrontends",
+    "clone_url": "https://github.com/mykeels/remotion-microfrontends.git",
+    "stars": 7,
+    "language": "TypeScript",
+    "license": null,
+    "description": "An experiment to see how microfrontends can enable a remotion composition to have its component loaded over a URL",
+    "default_branch": "master",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/gpu-scene",
+    "clone_url": "https://github.com/remotion-dev/gpu-scene.git",
+    "stars": 6,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Various 3D scenes, useful for testing if a Remotion render is GPU-accelerated",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "mrzhangguoguo/video-spec-remotion",
+    "clone_url": "https://github.com/mrzhangguoguo/video-spec-remotion.git",
+    "stars": 6,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Video Spec Builder for Remotion — 从分镜脚本到视频的 AI 技能，基于 feicaiclub/video-spec-builder 适配 Remotion",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/template-electron",
+    "clone_url": "https://github.com/remotion-dev/template-electron.git",
+    "stars": 5,
+    "language": "TypeScript",
+    "license": null,
+    "description": "https://www.remotion.dev/templates/electron",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "AleBrito124356/remotion-video-templates",
+    "clone_url": "https://github.com/AleBrito124356/remotion-video-templates.git",
+    "stars": 5,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Six programmatic video templates in Remotion — logo intro, lower thirds, kinetic typography, data-driven charts, captions, product promo — customizable via props",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/canvas-capture",
+    "clone_url": "https://github.com/remotion-dev/canvas-capture.git",
+    "stars": 4,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "description": "High-fidelity webpage recorder using HTML-in-canvas",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/lambda_go_sdk",
+    "clone_url": "https://github.com/remotion-dev/lambda_go_sdk.git",
+    "stars": 4,
+    "language": "Go",
+    "license": null,
+    "description": "Go library for invoking Remotion Lambda",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/colors-and-shapes",
+    "clone_url": "https://github.com/remotion-dev/colors-and-shapes.git",
+    "stars": 4,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Colorful animations made using @remotion/shpaes",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/the-dashboard",
+    "clone_url": "https://github.com/remotion-dev/the-dashboard.git",
+    "stars": 4,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Our and @ForOneRed's office dashboard",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "andchir/remotion-animations",
+    "clone_url": "https://github.com/andchir/remotion-animations.git",
+    "stars": 4,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A library of ready-made animations for Remotion",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Allen-Saji/diagram-kit",
+    "clone_url": "https://github.com/Allen-Saji/diagram-kit.git",
+    "stars": 4,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "ByteByteGo-style technical diagrams in React + Remotion. Same components render to PNG (blog/Twitter) and MP4 (Twitter video).",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/maplibre-example",
+    "clone_url": "https://github.com/remotion-dev/maplibre-example.git",
+    "stars": 3,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/template-empty",
+    "clone_url": "https://github.com/remotion-dev/template-empty.git",
+    "stars": 3,
+    "language": "TypeScript",
+    "license": null,
+    "description": "An empty canvas to get you started with Remotion",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/jumpcuts",
+    "clone_url": "https://github.com/remotion-dev/jumpcuts.git",
+    "stars": 3,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/vue-starter",
+    "clone_url": "https://github.com/remotion-dev/vue-starter.git",
+    "stars": 3,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A starter repository to use Remotion within Vue",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/glb-example",
+    "clone_url": "https://github.com/remotion-dev/glb-example.git",
+    "stars": 3,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Animate a .glb model in React Three Fiber",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "musebe/React-Remotion",
+    "clone_url": "https://github.com/musebe/React-Remotion.git",
+    "stars": 3,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Create videos using react and remotion",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "platan821/animation-techniques-kit",
+    "clone_url": "https://github.com/platan821/animation-techniques-kit.git",
+    "stars": 3,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Reusable Remotion techniques + components for building on-brand product/launch videos in code.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Asharuu/Motion-Graphics",
+    "clone_url": "https://github.com/Asharuu/Motion-Graphics.git",
+    "stars": 3,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Antigravity skill for recreating light-mode macOS desktop storytelling motion graphics with Remotion, React, TypeScript, deterministic spring physics, and synced UI SFX.",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "mquhuy/remotion-skill",
+    "clone_url": "https://github.com/mquhuy/remotion-skill.git",
+    "stars": 3,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "AI skill that generates MP4 videos from natural language prompts",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "ashokDevs/vidpie",
+    "clone_url": "https://github.com/ashokDevs/vidpie.git",
+    "stars": 3,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "An installable video editor built on Remotion, with click-to-source picking baked in",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "Quintui/shorts-studio",
+    "clone_url": "https://github.com/Quintui/shorts-studio.git",
+    "stars": 3,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Remotion template + Claude Code skills that turn a long-form talking-head video into edited vertical shorts",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "fanglifeng/popup-book-constraints-ad1b3f0a",
+    "clone_url": "https://github.com/fanglifeng/popup-book-constraints-ad1b3f0a.git",
+    "stars": 3,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Editable Remotion recreation of a paper pop-up book animation — Motionface ad1b3f0a",
+    "default_branch": "main",
+    "source": "github-search"
+  },
+  {
+    "full_name": "remotion-dev/kimi-code-plugin",
+    "clone_url": "https://github.com/remotion-dev/kimi-code-plugin.git",
+    "stars": 2,
+    "language": "JavaScript",
+    "license": null,
+    "description": "Remotion Agent Skills for Kimi Code",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/.github",
+    "clone_url": "https://github.com/remotion-dev/.github.git",
+    "stars": 2,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/video-buffering-example",
+    "clone_url": "https://github.com/remotion-dev/video-buffering-example.git",
+    "stars": 2,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Pause the video if content is buffering, and resume once it has finished loading",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/measure-item",
+    "clone_url": "https://github.com/remotion-dev/measure-item.git",
+    "stars": 2,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/template-element-library",
+    "clone_url": "https://github.com/remotion-dev/template-element-library.git",
+    "stars": 1,
+    "language": "TypeScript",
+    "license": null,
+    "description": "Build and publish your own Remotion Element library",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/lambda-ruby-sdk",
+    "clone_url": "https://github.com/remotion-dev/lambda-ruby-sdk.git",
+    "stars": 1,
+    "language": "Ruby",
+    "license": null,
+    "description": "Remotion Lambda Ruby SDK",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/cube-presentation",
+    "clone_url": "https://github.com/remotion-dev/cube-presentation.git",
+    "stars": 1,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "Cube presentation for @remotion/transitions",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/highlighter",
+    "clone_url": "https://github.com/remotion-dev/highlighter.git",
+    "stars": 1,
+    "language": "TypeScript",
+    "license": "MIT",
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/heart-animation",
+    "clone_url": "https://github.com/remotion-dev/heart-animation.git",
+    "stars": 1,
+    "language": "TypeScript",
+    "license": null,
+    "description": "❤️",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/athletes-eye",
+    "clone_url": "https://github.com/remotion-dev/athletes-eye.git",
+    "stars": 1,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/svelte-starter",
+    "clone_url": "https://github.com/remotion-dev/svelte-starter.git",
+    "stars": 1,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/at-remotion",
+    "clone_url": "https://github.com/remotion-dev/at-remotion.git",
+    "stars": 1,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/whats-new-in-remotion",
+    "clone_url": "https://github.com/remotion-dev/whats-new-in-remotion.git",
+    "stars": 0,
+    "language": "TypeScript",
+    "license": null,
+    "description": "",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  },
+  {
+    "full_name": "remotion-dev/angular-starter",
+    "clone_url": "https://github.com/remotion-dev/angular-starter.git",
+    "stars": 0,
+    "language": "TypeScript",
+    "license": null,
+    "description": "A starter repository to use Remotion within Angular",
+    "default_branch": "main",
+    "source": "remotion-dev"
+  }
+]

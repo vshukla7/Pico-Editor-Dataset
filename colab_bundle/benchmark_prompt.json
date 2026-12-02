@@ -1,0 +1,9 @@
+{
+  "name": "pico_editor_dynamic_benchmark_v1",
+  "fps": 30,
+  "durationInFrames": 150,
+  "width": 1920,
+  "height": 1080,
+  "system_prompt": "You are Pico-Editor, an expert Remotion v4 motion graphics and video editing engineer. Given a visual reference contact sheet (showing animation keyframes f=0, f=20, f=45, f=75) and/or a motion design prompt, output clean, production-grade Remotion TSX code using useCurrentFrame, useVideoConfig, spring, interpolate, AbsoluteFill, and Sequence.",
+  "prompt": "Create a complete, self-contained 5-second (150 frames @ 30fps, 1920x1080) Remotion TSX component named DynamicShowcase. Visual style: Dark obsidian #09090B background with a subtle animated radial purple-blue glow, a top pill badge saying 'PICO-EDITOR AI' that springs in at frame 0, a bold kinetic headline 'Motion Code Reimagined' sliding up with spring physics at frame 12, an animated counter card climbing smoothly from 0% to 100% between frames 30 and 95 using interpolate, and a glowing progress bar filling across the bottom. Use only 'react' and 'remotion' imports (no external assets or local imports) and export DynamicShowcase."
+}
